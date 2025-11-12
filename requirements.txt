@@ -1,0 +1,31 @@
+# fastapi==0.111.0
+# uvicorn==0.30.0
+# numpy
+# opencv-python-headless
+# mediapipe
+# deepface
+# pydantic==2.8.2
+# python-multipart==0.0.9
+
+
+# Core Computer Vision & Audio
+opencv-python>=4.8.0
+sounddevice>=0.4.6
+numpy>=1.24.0
+
+# Data Processing
+pandas>=2.0.0
+
+# Emotion Recognition
+deepface>=0.0.79
+tf-keras>=2.15.0
+
+# Pose/Hand/Face Tracking
+mediapipe>=0.10.0
+
+# Generative AI (Optional - for Claude API integration)
+anthropic>=0.18.0
+
+# Additional Dependencies for DeepFace
+tensorflow>=2.15.0
+gdown>=4.7.1
